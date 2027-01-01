@@ -5,6 +5,7 @@ require 'rackup'
 module Redirectly
   class Command < MisterBin::Command
     include Colsole
+
     help 'Start the redirect server'
     version Redirectly::VERSION
 
